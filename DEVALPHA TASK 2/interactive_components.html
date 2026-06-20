@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Web Components – Task 2 | DevAlpha Internship</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- PAGE HEADER -->
+    <header class="page-header">
+      <h1>&#128187; Interactive Web Components</h1>
+      <p>Frontend Development Internship — DevAlpha Technologies</p>
+      <div class="header-badges">
+        <span class="badge">&#128100; Muhammad Aqib Javed</span>
+        <span class="badge">&#128196; Offer ID: DA/AB155465</span>
+        <span class="badge">&#128197; June – July 2026</span>
+      </div>
+    </header>
+
+    <main class="main-wrap">
+      <!-- TASK INFORMATION CARD -->
+      <div class="task-info-card">
+        <div class="task-info-header">
+          <h2>&#128203; Task 2 — Interactive Web Components</h2>
+          <span>Easy Level</span>
+        </div>
+        <div class="task-info-body">
+          <div class="task-info-item">
+            <label>Objective</label>
+            <p>
+              Build dynamic UI features using HTML, CSS, and vanilla JavaScript.
+            </p>
+          </div>
+          <div class="task-info-item">
+            <label>Difficulty</label>
+            <p>Easy — Recommended for portfolio building</p>
+          </div>
+          <div class="task-info-item">
+            <label>Requirements</label>
+            <p>
+              Complete implementation, proper documentation, and professional
+              presentation.
+            </p>
+          </div>
+          <div class="task-info-item">
+            <label>Outcome</label>
+            <p>
+              Portfolio-ready practical project with reusable interactive
+              components.
+            </p>
+          </div>
+          <div class="task-info-item full">
+            <label>Components Implemented (9 Total)</label>
+            <div class="task-components-list">
+              <span class="task-comp-tag">&#128196; Tabs</span>
+              <span class="task-comp-tag">&#9989; Todo App</span>
+              <span class="task-comp-tag">&#128712; Modal</span>
+              <span class="task-comp-tag">&#128444; Image Slider</span>
+              <span class="task-comp-tag">&#128196; Accordion</span>
+              <span class="task-comp-tag">&#128290; Counter</span>
+              <span class="task-comp-tag">&#128203; Custom Dropdown</span>
+              <span class="task-comp-tag">&#128200; Progress Bars</span>
+              <span class="task-comp-tag">&#128221; Form Validator</span>
+            </div>
+          </div>
+          <div class="task-info-item full">
+            <label>Submission Status</label>
+            <span class="task-status"
+              >&#9989; Completed — All components implemented and tested</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPONENT 1: TABS -->
+      <div class="comp-card">
+        <div class="comp-card-header">
+          <div class="comp-number">1</div>
+          <h2>Tabs</h2>
+          <span>Dynamic panel switching</span>
+        </div>
+        <div class="comp-body">
+          <div class="tabs-nav">
+            <button
+              class="tab-btn active"
+              onclick="switchTab(this, 'tab-home')"
+            >
+              &#127968; Home
+            </button>
+            <button class="tab-btn" onclick="switchTab(this, 'tab-about')">
+              &#128100; About
+            </button>
+            <button class="tab-btn" onclick="switchTab(this, 'tab-services')">
+              &#128188; Services
+            </button>
+            <button class="tab-btn" onclick="switchTab(this, 'tab-contact')">
+              &#9993;&#65039; Contact
+            </button>
+          </div>
+          <div id="tab-home" class="tab-panel active">
+            Welcome to the home tab. This is where your main content lives.
+            Click other tabs to switch panels without a page reload.
+          </div>
+          <div id="tab-about" class="tab-panel">
+            This is the about tab. Describe your team, mission, and vision here.
+            Tabs keep content organized and user-friendly.
+          </div>
+          <div id="tab-services" class="tab-panel">
+            List your services here. Tabs are perfect for showcasing multiple
+            offerings in a compact, accessible layout.
+          </div>
+          <div id="tab-contact" class="tab-panel">
+            Reach us at hello@nexus.io or call +1 (800) 123-4567. Available
+            Monday to Friday, 9am to 6pm.
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPONENT 2: TODO APP -->
+      <div class="comp-card">
+        <div class="comp-card-header">
+          <div class="comp-number">2</div>
+          <h2>Todo App</h2>
+          <span>Add, complete and delete tasks</span>
+        </div>
+        <div class="comp-body">
+          <div class="todo-input-row">
+            <input
+              type="text"
+              id="todo-input"
+              placeholder="Add a new task and press Enter..."
+              onkeydown="if (event.key === 'Enter') addTodo();"
+            />
+            <button class="btn-primary" onclick="addTodo()">+ Add</button>
+          </div>
+          <div class="todo-list" id="todo-list">
+            <div class="todo-item">
+              <input type="checkbox" onchange="toggleTodo(this)" /><span
+                >Design the landing page layout</span
+              ><button
+                class="todo-del"
+                onclick="deleteTodo(this)"
+                aria-label="Delete"
+              >
+                &#128465;
+              </button>
+            </div>
+            <div class="todo-item">
+              <input type="checkbox" onchange="toggleTodo(this)" /><span
+                >Build interactive web components</span
+              ><button
+                class="todo-del"
+                onclick="deleteTodo(this)"
+                aria-label="Delete"
+              >
+                &#128465;
+              </button>
+            </div>
+            <div class="todo-item">
+              <input type="checkbox" checked onchange="toggleTodo(this)" /><span
+                class="done"
+                >Submit internship Task 1</span
+              ><button
+                class="todo-del"
+                onclick="deleteTodo(this)"
+                aria-label="Delete"
+              >
+                &#128465;
+              </button>
+            </div>
+          </div>
+          <div class="todo-footer">
+            <span id="todo-stats"></span
+            ><button class="btn-sm" onclick="clearCompleted()">
+              Clear completed
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPONENT 3: MODAL -->
+      <div class="comp-card">
+        <div class="comp-card-header">
+          <div class="comp-number">3</div>
+          <h2>Modal</h2>
+          <span>Overlay dialogs</span>
+        </div>
+        <div class="comp-body">
+          <p style="font-size: 14px; color: #868e96; margin-bottom: 16px">
+            Click a button to open a modal. Press Escape or click outside to
+            close.
+          </p>
+          <div class="modal-btns">
+            <button class="btn-primary" onclick="openModal('modal-info')">
+              &#8505;&#65039; Info modal
+            </button>
+            <button class="btn-outline" onclick="openModal('modal-confirm')">
+              &#9888;&#65039; Confirm modal
+            </button>
+            <button
+              class="btn-sm"
+              onclick="openModal('modal-success')"
+              style="background: #eaf3de; border-color: #c0dd97; color: #3b6d11"
+            >
+              &#9989; Success modal
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="modal-overlay"
+        id="modal-info"
+        onclick="closeModalBg(event, 'modal-info')"
+      >
+        <div class="modal-box" role="dialog" aria-modal="true">
+          <div class="modal-header">
+            <h3>&#8505;&#65039; Information</h3>
+            <button
+              class="modal-close"
+              onclick="closeModal('modal-info')"
+              aria-label="Close"
+            >
+              &times;
+            </button>
+          </div>
+          <div class="modal-body">
+            This is an info modal. Modals are great for displaying messages,
+            forms, or confirmations without leaving the current page. Close by
+            clicking outside, pressing Escape, or the x button.
+          </div>
+          <div class="modal-footer">
+            <button class="btn-primary" onclick="closeModal('modal-info')">
+              Got it
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal-overlay"
+        id="modal-confirm"
+        onclick="closeModalBg(event, 'modal-confirm')"
+      >
+        <div class="modal-box" role="dialog" aria-modal="true">
+          <div class="modal-header">
+            <h3>&#9888;&#65039; Are you sure?</h3>
+            <button
+              class="modal-close"
+              onclick="closeModal('modal-confirm')"
+              aria-label="Close"
+            >
+              &times;
+            </button>
+          </div>
+          <div class="modal-body">
+            This action cannot be undone. Please confirm that you want to
+            proceed with deleting this item permanently.
+          </div>
+          <div class="modal-footer">
+            <button class="btn-outline" onclick="closeModal('modal-confirm')">
+              Cancel</button
+            ><button class="btn-danger" onclick="closeModal('modal-confirm')">
+              Yes, delete
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal-overlay"
+        id="modal-success"
+        onclick="closeModalBg(event, 'modal-success')"
+      >
+        <div class="modal-box" role="dialog" aria-modal="true">
+          <div class="modal-header">
+            <h3>&#9989; Success!</h3>
+            <button
+              class="modal-close"
+              onclick="closeModal('modal-success')"
+              aria-label="Close"
+            >
+              &times;
+            </button>
+          </div>
+          <div class="modal-body">
+            Your action was completed successfully. Everything is working as
+            expected.
+          </div>
+          <div class="modal-footer">
+            <button
+              class="btn-primary"
+              style="background: #639922"
+              onclick="closeModal('modal-success')"
+            >
+              Awesome!
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPONENT 4: SLIDER -->
+      <div class="comp-card">
+        <div class="comp-card-header">
+          <div class="comp-number">4</div>
+          <h2>Image Slider</h2>
+          <span>Auto-play with manual controls</span>
+        </div>
+        <div class="comp-body">
+          <div class="slider-wrap">
+            <div class="slider-track" id="slider-track">
+              <div class="slide slide-1">
+                <div class="slide-icon">&#128640;</div>
+                <div class="slide-title">Fast performance</div>
+                <div class="slide-sub">
+                  Optimized for every device and screen size
+                </div>
+              </div>
+              <div class="slide slide-2">
+                <div class="slide-icon">&#128737;&#65039;</div>
+                <div class="slide-title">Secure by default</div>
+                <div class="slide-sub">
+                  Enterprise-grade protection built right in
+                </div>
+              </div>
+              <div class="slide slide-3">
+                <div class="slide-icon">&#128202;</div>
+                <div class="slide-title">Real-time analytics</div>
+                <div class="slide-sub">
+                  Track every metric that matters to you
+                </div>
+              </div>
+            </div>
+            <button
+              class="slider-btn slider-prev"
+              onclick="moveSlider(-1)"
+              aria-label="Previous"
+            >
+              &#8249;
+            </button>
+            <button
+              class="slider-btn slider-next"
+              onclick="moveSlider(1)"
+              aria-label="Next"
+            >
+              &#8250;
+            </button>
+          </div>
+          <div class="slider-dots">
+            <button
+              class="dot active"
+              onclick="goToSlide(0)"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              class="dot"
+              onclick="goToSlide(1)"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              class="dot"
+              onclick="goToSlide(2)"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPONENT 5: ACCORDION -->
+      <div class="comp-card">
+        <div class="comp-card-header">
+          <div class="comp-number">5</div>
+          <h2>Accordion / FAQ</h2>
+          <span>Expand and collapse content</span>
+        </div>
+        <div class="comp-body">
+          <div class="accordion">
+            <div class="acc-item open">
+              <button
+                class="acc-header"
+                onclick="toggleAcc(this)"
+                aria-expanded="true"
+              >
+                What is frontend development?
+                <span class="acc-icon">&#9660;</span>
+              </button>
+              <div class="acc-body">
+                <p>
+                  Frontend development is the practice of building the visual
+                  and interactive parts of a website that users see and interact
+                  with, using HTML, CSS, and JavaScript.
+                </p>
+              </div>
+            </div>
+            <div class="acc-item">
+              <button
+                class="acc-header"
+                onclick="toggleAcc(this)"
+                aria-expanded="false"
+              >
+                What does this internship cover?
+                <span class="acc-icon">&#9660;</span>
+              </button>
+              <div class="acc-body">
+                <p>
+                  This internship covers responsive design, interactive UI
+                  components, frontend application development, and advanced
+                  platform building across 4 progressive tasks.
+                </p>
+              </div>
+            </div>
+            <div class="acc-item">
+              <button
+                class="acc-header"
+                onclick="toggleAcc(this)"
+                aria-expanded="false"
+              >
+                How long is the internship?
+                <span class="acc-icon">&#9660;</span>
+              </button>
+              <div class="acc-body">
+                <p>
+                  The internship runs for 1 month from 10th June 2026 to 10th
+                  July 2026. Interns must complete a minimum of 2 out of 4
+                  projects for evaluation.
+                </p>
+              </div>
+            </div>
+            <div class="acc-item">
+              <button
+                class="acc-header"
+                onclick="toggleAcc(this)"
+                aria-expanded="false"
+              >
+                Is prior experience required?
+                <span class="acc-icon">&#9660;</span>
+              </button>
+              <div class="acc-body">
+                <p>
+                  Basic knowledge of HTML, CSS, and JavaScript is helpful. The
+                  program is designed for hands-on learning so building as you
+                  go is very much encouraged.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPONENT 6: COUNTER -->
+      <div class="comp-card">
+        <div class="comp-card-header">
+          <div class="comp-number">6</div>
+          <h2>Counter</h2>
+          <span>Increment, decrement and reset</span>
+        </div>
+        <div class="comp-body">
+          <div class="counter-wrap">
+            <div class="counter-row">
+              <button
+                class="counter-btn"
+                onclick="changeCount(-1)"
+                aria-label="Decrease"
+              >
+                &#8722;
+              </button>
+              <div class="counter-val" id="counter-val" aria-live="polite">
+                0
+              </div>
+              <button
+                class="counter-btn"
+                onclick="changeCount(1)"
+                aria-label="Increase"
+              >
+                +
+              </button>
+            </div>
+            <p class="counter-info" id="counter-info">
+              Click + or - to change the count
+            </p>
+            <button class="btn-sm" onclick="resetCount()">
+              &#8635; Reset to zero
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPONENT 7: DROPDOWN -->
+      <div class="comp-card">
+        <div class="comp-card-header">
+          <div class="comp-number">7</div>
+          <h2>Custom Dropdown</h2>
+          <span>Fully styled select menu</span>
+        </div>
+        <div class="comp-body">
+          <div class="dropdown-wrap" id="dropdown">
+            <div
+              class="dropdown-trigger"
+              onclick="toggleDropdown()"
+              role="button"
+              tabindex="0"
+              onkeydown="
+                if (event.key === 'Enter' || event.key === ' ')
+                  toggleDropdown();
+              "
+              aria-haspopup="listbox"
+              aria-expanded="false"
+            >
+              <span id="dropdown-selected">Select a frontend skill</span>
+              <span class="dropdown-arrow">&#9662;</span>
+            </div>
+            <div class="dropdown-menu" role="listbox">
+              <div class="dropdown-item" onclick="selectOption('HTML and CSS')">
+                &#127912; HTML and CSS
+              </div>
+              <div class="dropdown-item" onclick="selectOption('JavaScript')">
+                &#9889; JavaScript
+              </div>
+              <div class="dropdown-item" onclick="selectOption('Node.js')">
+                &#9883;&#65039; React.js#128187; Node.js
+              </div>
+              <div class="dropdown-item" onclick="selectOption('Tailwind CSS')">
+                &#128168; Tailwind CSS
+              </div>
+              <div
+                class="dropdown-item"
+                onclick="selectOption('Git and GitHub')"
+              >
+                &#128024; Git and GitHub
+              </div>
+            </div>
+          </div>
+          <p
+            class="dropdown-result"
+            id="dropdown-result"
+            aria-live="polite"
+          ></p>
+        </div>
+      </div>
+
+      <!-- COMPONENT 8: PROGRESS BARS -->
+      <div class="comp-card">
+        <div class="comp-card-header">
+          <div class="comp-number">8</div>
+          <h2>Progress Bars</h2>
+          <span>Animated skill indicators</span>
+        </div>
+        <div class="comp-body">
+          <div class="progress-list">
+            <div class="progress-item">
+              <label>HTML and CSS <span id="p1-val">75%</span></label>
+              <div class="progress-track">
+                <div
+                  class="progress-fill fill-blue"
+                  id="p1"
+                  style="width: 75%"
+                  role="progressbar"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                ></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <label>JavaScript <span id="p2-val">60%</span></label>
+              <div class="progress-track">
+                <div
+                  class="progress-fill fill-green"
+                  id="p2"
+                  style="width: 60%"
+                  role="progressbar"
+                  aria-valuenow="60"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                ></div>
+              </div>
+            </div>
+            <div class="progress-item">
+              <label>CSS Animations <span id="p3-val">40%</span></label>
+              <div class="progress-track">
+                <div
+                  class="progress-fill fill-amber"
+                  id="p3"
+                  style="width: 40%"
+                  role="progressbar"
+                  aria-valuenow="40"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                ></div>
+              </div>
+            </div>
+          </div>
+          <div class="progress-controls">
+            <button class="btn-primary" onclick="animateProgress()">
+              &#9654; Animate
+            </button>
+            <button class="btn-sm" onclick="resetProgress()">
+              &#8635; Reset
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPONENT 9: FORM VALIDATOR -->
+      <div class="comp-card">
+        <div class="comp-card-header">
+          <div class="comp-number">9</div>
+          <h2>Form Validator</h2>
+          <span>Real-time input validation</span>
+        </div>
+        <div class="comp-body">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="f-name">First name *</label
+              ><input
+                type="text"
+                id="f-name"
+                placeholder="Muhammad Aqib"
+                oninput="validateField(this, 'name')"
+              /><span class="field-msg" id="msg-f-name"></span>
+            </div>
+            <div class="form-field">
+              <label for="f-email">Email address *</label
+              ><input
+                type="email"
+                id="f-email"
+                placeholder="aqib@email.com"
+                oninput="validateField(this, 'email')"
+              /><span class="field-msg" id="msg-f-email"></span>
+            </div>
+            <div class="form-field">
+              <label for="f-phone">Phone number *</label
+              ><input
+                type="text"
+                id="f-phone"
+                placeholder="+92 300 1234567"
+                oninput="validateField(this, 'phone')"
+              /><span class="field-msg" id="msg-f-phone"></span>
+            </div>
+            <div class="form-field">
+              <label for="f-skill">Top skill *</label
+              ><select id="f-skill" onchange="validateField(this, 'select')">
+                <option value="">Select a skill</option>
+                <option>HTML and CSS</option>
+                <option>JavaScript</option></select
+              ><span class="field-msg" id="msg-f-skill"></span>
+            </div>
+            <div class="form-field full">
+              <label for="f-msg">Message *</label
+              ><textarea
+                id="f-msg"
+                placeholder="Tell us about yourself and your goals..."
+                oninput="validateField(this, 'message')"
+              ></textarea
+              ><span class="field-msg" id="msg-f-msg"></span>
+            </div>
+            <div class="form-field full">
+              <button
+                class="btn-primary"
+                onclick="submitForm()"
+                style="
+                  width: 100%;
+                  padding: 12px;
+                  justify-content: center;
+                  font-size: 15px;
+                "
+              >
+                Submit application
+              </button>
+            </div>
+          </div>
+          <div class="form-result" id="form-result" role="alert"></div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="page-footer">
+      <p>
+        Task 2 — Interactive Web Components &nbsp;|&nbsp; Muhammad Aqib Javed
+        &nbsp;|&nbsp; DevAlpha Technologies Frontend Internship 2026
+      </p>
+    </footer>
+  </body>
+  <script src="app.js"></script>
+</html>

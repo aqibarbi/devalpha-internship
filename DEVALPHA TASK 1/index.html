@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Responsive viewport for all screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexus – Build smarter, grow faster</title>
+
+    <!-- Google Fonts: Inter for clean professional look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    
+  </head>
+
+  <body>
+
+    <!-- =============================================
+        NAVIGATION BAR
+    ============================================= -->
+    <header>
+      <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar-inner">
+          <!-- Logo -->
+          <a href="#" class="nav-logo" aria-label="Nexus home">
+            <img src="logo (1).png" alt="logo" srcset="">
+            Nexus
+          </a>
+
+          <!-- Desktop Navigation Links -->
+          <ul class="nav-links" role="list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+
+          <!-- CTA Button -->
+          <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            Get started
+          </button>
+
+          <!-- Hamburger (Mobile Only) -->
+          <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div class="mobile-menu" id="mobile-menu" role="menu">
+          <a href="#features" onclick="closeMobile()">Features</a>
+          <a href="#services" onclick="closeMobile()">Services</a>
+          <a href="#testimonials" onclick="closeMobile()">Reviews</a>
+          <a href="#contact" onclick="closeMobile()">Contact</a>
+          <button class="mobile-cta"
+            onclick="closeMobile(); document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            Get started
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- =============================================
+          HERO SECTION
+      ============================================= -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container">
+          <div class="row">
+            <span class="hero-badge">
+              ⚡ Trusted by 10,000+ teams worldwide
+            </span>
+            <h1 id="hero-heading">Build smarter, grow faster with Nexus</h1>
+            <p>
+              A modern platform designed to streamline your workflow,
+              boost productivity, and scale your business with confidence.
+            </p>
+            <div class="hero-btns">
+              <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+                🚀 Start for free
+              </button>
+              <button class="btn-outline" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">
+                See how it works
+              </button>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =============================================
+          STATS BAR
+      ============================================= -->
+      <section class="stats-bar" aria-label="Key statistics">
+        <div class="container-fluid">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-number">10K+</div>
+              <div class="stat-label">Active users</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">98%</div>
+              <div class="stat-label">Satisfaction rate</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">150+</div>
+              <div class="stat-label">Countries served</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">24/7</div>
+              <div class="stat-label">Support available</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =============================================
+          FEATURES SECTION
+      ============================================= -->
+      <section class="features-section" id="features" aria-labelledby="features-heading">
+        <div class="container">
+          <p class="section-tag">Why Nexus</p>
+          <h2 class="section-title" id="features-heading">Everything you need, in one place</h2>
+          <p class="section-sub">
+            Nexus brings together the tools your team needs to collaborate,
+            build, and deliver — without switching tabs.
+          </p>
+
+          <div class="features-grid">
+            <!-- Feature 1 -->
+            <div class="feature-card">
+              <div class="feature-icon" aria-hidden="true">⚡</div>
+              <h3>Lightning fast</h3>
+              <p>Optimized for speed so your team never has to wait. Sub-second load times, always.</p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-card">
+              <div class="feature-icon" aria-hidden="true">🛡️</div>
+              <h3>Secure by default</h3>
+              <p>Enterprise-grade security built in from day one. Your data stays yours, always.</p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-card">
+              <div class="feature-icon" aria-hidden="true">📊</div>
+              <h3>Real-time analytics</h3>
+              <p>Track performance, spot trends, and make data-driven decisions in real time.</p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="feature-card">
+              <div class="feature-icon" aria-hidden="true">🔌</div>
+              <h3>Easy integrations</h3>
+              <p>Connect your favorite tools in one click. Slack, Notion, GitHub, and more.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =============================================
+          SERVICES SECTION
+      ============================================= -->
+      <section class="services-section" id="services" aria-labelledby="services-heading">
+        <div class="container">
+          <p class="section-tag">What we offer</p>
+          <h2 class="section-title" id="services-heading">Our core services</h2>
+          <p class="section-sub">
+            Tailored solutions that adapt to your team's unique needs and growth stage.
+          </p>
+
+          <div class="services-grid">
+            <div class="service-card">
+              <span class="service-num">01</span>
+              <h3>Product strategy</h3>
+              <p>Define clear goals, prioritize features, and build a roadmap that actually ships.</p>
+            </div>
+            <div class="service-card">
+              <span class="service-num">02</span>
+              <h3>UI / UX design</h3>
+              <p>Beautiful, accessible interfaces your users will love — crafted with precision.</p>
+            </div>
+            <div class="service-card">
+              <span class="service-num">03</span>
+              <h3>Development</h3>
+              <p>Clean, scalable code delivered fast. From MVP to enterprise, we build it right.</p>
+            </div>
+            <div class="service-card">
+              <span class="service-num">04</span>
+              <h3>Growth support</h3>
+              <p>Ongoing analytics, A/B testing, and optimization to keep you moving forward.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =============================================
+          TESTIMONIALS SECTION
+      ============================================= -->
+      <section class="testimonials-section" id="testimonials" aria-labelledby="testi-heading">
+        <div class="container">
+          <p class="section-tag">Testimonials</p>
+          <h2 class="section-title" id="testi-heading">What our users say</h2>
+          <p class="section-sub">Real feedback from real teams who use Nexus every day.</p>
+
+          <div class="testimonials-grid">
+            <!-- Testimonial 1 -->
+            <div class="testi-card">
+              <div class="testi-stars" aria-label="5 stars">★★★★★</div>
+              <blockquote>
+                "Nexus transformed how our team collaborates. We shipped 3x faster in just two months."
+              </blockquote>
+              <div class="testi-author">
+                <div class="avatar" aria-hidden="true">SR</div>
+                <div class="author-info">
+                  <p class="name">Sarah R.</p>
+                  <p class="role">CTO, Launchpad Inc.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testi-card">
+              <div class="testi-stars" aria-label="5 stars">★★★★★</div>
+              <blockquote>
+                "The analytics dashboard alone saved us hours of manual reporting every single week."
+              </blockquote>
+              <div class="testi-author">
+                <div class="avatar" aria-hidden="true">AM</div>
+                <div class="author-info">
+                  <p class="name">Ahmed M.</p>
+                  <p class="role">Product Lead, Stackery</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testi-card">
+              <div class="testi-stars" aria-label="5 stars">★★★★★</div>
+              <blockquote>
+                "Simple to set up, powerful to use. Nexus is the tool I wish I'd found years ago."
+              </blockquote>
+              <div class="testi-author">
+                <div class="avatar" aria-hidden="true">PK</div>
+                <div class="author-info">
+                  <p class="name">Priya K.</p>
+                  <p class="role">Founder, Brightwave</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =============================================
+          CTA / EMAIL CAPTURE SECTION
+      ============================================= -->
+      <section class="cta-section" id="contact" aria-labelledby="cta-heading">
+        <h2 id="cta-heading">Ready to get started?</h2>
+        <p>Join thousands of teams already building with Nexus. No credit card required.</p>
+        <form class="cta-form" onsubmit="handleSubmit(event)" novalidate>
+          <input type="email" placeholder="Enter your email address" id="email-input" aria-label="Email address"
+            required />
+          <button type="submit">Get early access</button>
+        </form>
+        <p id="form-msg" style="margin-top:14px; font-size:14px; color:#85B7EB; display:none;">
+          ✅ You're on the list! We'll be in touch soon.
+        </p>
+      </section>
+
+    </main>
+
+    <!-- =============================================
+        FOOTER
+    ============================================= -->
+    <footer class="footer" role="contentinfo">
+      <div class="footer-inner">
+        <p>© 2026 Nexus Solutions. All rights reserved.</p>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Support</a>
+          <a href="#">Blog</a>
+        </nav>
+      </div>
+    </footer>
+
+    
+
+  </body>
+  <script src="app.js"></script>
+
+</html>
